@@ -17,7 +17,7 @@ const Hero = ({ darkMode, language }) => {
   }, []);
 
   const handleResumeClick = () => {
-    window.open('https://drive.google.com/file/d/1AMNaJSMHUVTpsJt6cnMeNH7CvQkpmD3y/view', '_blank');
+    window.open('/Yahia_Samir_Flutter_CV.pdf', '_blank');
   };
 
   return (

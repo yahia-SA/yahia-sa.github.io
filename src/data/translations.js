@@ -11,6 +11,8 @@ import canSpeechIcon from "/src/assets/can-speech-icon.png";
 import rentcarzIcon from "/src/assets/rentcarz-icon.png";
 import fahsyPartnersIcon from "/src/assets/fahsy-partners-icon.png";
 import egyGymIcon from "/src/assets/egy-gym-icon.png";
+import memoryChatIcon from "/src/assets/memorychat-icon.png";
+import asaarAlsouqIcon from "/src/assets/asaar-alsouq-icon.png";
 
 const translations = {
   en: {
@@ -25,9 +27,9 @@ const translations = {
     hero: {
       greeting: "Hello, I'm",
       name: "Yahia Samir",
-      title: "Mobile Software Engineer",
+      title: "Flutter Developer",
       description:
-        "Mobile software engineer building production-ready Android and iOS apps with Flutter, Kotlin, and Swift. I focus on clean architecture, scalable systems, and polished UX—Firebase, REST APIs, and performance you can measure.",
+        "Flutter engineer with 2+ years of experience and 7+ production apps on Android and iOS, with a Kotlin & Swift background. I build offline-first, scalable apps with Clean Architecture, BLoC, Supabase, Firebase and PowerSync, shipped to apps with 10K+ total downloads.",
       contactBtn: "Contact Me",
       projectsBtn: "View Projects",
       resumeBtn: "My Resume",
@@ -37,7 +39,8 @@ const translations = {
       subtitle:
         "A dedicated developer with a passion for creating impactful digital solutions",
       paragraphs: [
-        "Mobile software engineer building production-ready Android and iOS apps with Flutter, Kotlin, and Swift. I focus on clean architecture, scalable systems, and polished UX—Firebase, REST APIs, and measurable performance.",
+        "Flutter engineer with 2+ years of experience delivering 7+ production mobile applications across Android and iOS. Strong background in Clean Architecture, SOLID principles, offline-first systems, and scalable Flutter development.",
+        "I build and maintain production apps with BLoC, Supabase, Firebase, PowerSync and CI/CD, deploying across mobile and desktop. The apps I've worked on have 10K+ total downloads, and I care about performance, reliability, and user experience.",
       ],
       details: {
         age: "Age",
@@ -68,18 +71,25 @@ const translations = {
       ],
       work: [
         {
-          position: "Mobile Developer (Android & iOS)",
-          company: "Ebdaa Digital Technology",
-          date: "Jan 2026 – Present",
+          position: "Flutter Developer",
+          company: "MemoryChat (Remote)",
+          date: "Jun 2026 – Present",
           description:
-            "• Developed native Android and iOS apps using Kotlin and Swift with Clean Architecture. • Integrated Firebase (Auth, Firestore, Cloud Functions), push notifications, and REST APIs. • Improved UI responsiveness and navigation, increasing user retention by 15%. • Implemented CI/CD and automated testing, reducing app crashes by 20%. • Delivered 3 production apps with scalable, maintainable codebases.",
+            "• Developing an AI-powered, subscription-based app with Flutter, Supabase, and PowerSync across mobile and desktop platforms. • Implementing offline-first synchronization, voice recording/playback, and real-time data experiences.",
         },
         {
-          position: "Freelance Flutter Developer",
-          company: "Self-Employed",
+          position: "Flutter Developer (Freelance)",
+          company: "Self-Employed — Alexandria, Egypt",
           date: "Oct 2024 – Present",
           description:
-            "• Built cross-platform apps with Flutter using Bloc and Riverpod. • Integrated offline storage (Hive, SQLite) with Firebase backends. • Delivered 2 production apps with optimized performance and polished UI.",
+            "• Architected and delivered cross-platform Flutter apps using Clean Architecture, SOLID, and the Repository pattern. • Integrated REST APIs (Dio), Firebase (Auth, Firestore, FCM), and Supabase (PostgreSQL, Auth, Storage, Edge Functions). • Configured Flutter Flavors (dev/staging/prod) with environment variables for API keys and feature flags. • Profiled and optimized performance with Flutter DevTools; wrote unit, widget, and integration tests.",
+        },
+        {
+          position: "Mobile Developer (Android & iOS)",
+          company: "Ebdaa Digital Technology — Doha, Qatar (Remote)",
+          date: "Jan 2026 – Apr 2026",
+          description:
+            "• Developed native Android (Kotlin) and iOS (Swift) apps using Clean Architecture and Firebase services. • Worked with GitHub Actions, Fastlane, app signing, deployment workflows, and store release management.",
         },
         {
           position: "IT Specialist – Reserve Officer",
@@ -103,9 +113,18 @@ const translations = {
         "Here are some of the projects I've worked on. Each one has taught me valuable lessons and helped me grow as a developer.",
       items: [
         {
+          title: "MemoryChat — AI Memory Platform",
+          description:
+            "AI-powered chat and memory-saving platform with subscription-based monetization and offline-first sync across mobile and desktop.",
+          image: memoryChatIcon,
+          technologies: ["Flutter", "Supabase", "PowerSync", "AI", "BLoC", "Offline-first"],
+          googlePlayUrl:
+            "https://play.google.com/store/apps/details?id=app.memorychat.app",
+        },
+        {
           title: "Egy Gym App",
           description:
-            "All-in-one gym management platform for Egyptian fitness centers with workout programming, progressive overload tracking, BMR-based nutrition, and real-time notifications.",
+            "Multi-role gym management platform (Admin, Coach, Reception, Trainee) with workout programs, BMR-based nutrition plans, body analytics, real push notifications, and a full Arabic RTL UI.",
           image: egyGymIcon,
           technologies: ["Flutter", "Supabase", "Firebase FCM", "BLoC/Cubit", "Clean Architecture"],
           googlePlayUrl:
@@ -113,11 +132,20 @@ const translations = {
           appStoreUrl: "https://apps.apple.com/eg/app/egy-gym-app/id6768382862",
         },
         {
+          title: "Asaar Alsouq — Market Prices Tracker",
+          description:
+            "Tracks everyday market prices with offline-first data and real-time price alerts.",
+          image: asaarAlsouqIcon,
+          technologies: ["Flutter", "Offline-first", "Real-time Price Alerts"],
+          googlePlayUrl:
+            "https://play.google.com/store/apps/details?id=com.asaaralsouq.app",
+        },
+        {
           title: "Elecadi",
           description:
             "Electronics e-commerce app: product browsing, purchasing, and order tracking.",
           image: elecadiIcon,
-          technologies: ["Flutter", "E-commerce", "REST APIs", "Clean Architecture"],
+          technologies: ["Flutter", "Flutter Flavors", "Performance Optimization", "Store Release"],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.elcadi.app.com",
           appStoreUrl: "https://apps.apple.com/us/app/elecadi/id6468905939",
@@ -127,7 +155,7 @@ const translations = {
           description:
             "Taxi booking with ride requests, payments, and real-time driver tracking.",
           image: rateelTaxiIcon,
-          technologies: ["Flutter", "Real-time tracking", "Maps", "Payments"],
+          technologies: ["Flutter", "Real-time Tracking", "Payment Integration", "Dart Streams"],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.codeCraft.rateelTaxi",
         },
@@ -139,8 +167,9 @@ const translations = {
           technologies: [
             "Flutter",
             "Clean Architecture",
+            "Bloc",
             "REST APIs",
-            "Mobile Development",
+            "Offline-first",
           ],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.can.canelmarg",
@@ -181,14 +210,14 @@ const translations = {
         {
           title: "Fixiez App",
           description:
-            "A comprehensive App for managing maintenance services and technicians.",
+            "Home services app for booking maintenance technicians, with a wallet and rating system.",
           image: fixiezimage,
           technologies: [
             "Flutter",
-            "Rest API",
-            "Shared Preferences",
+            "Clean Architecture",
             "Dio",
             "Bloc",
+            "Wallet & Rating System",
           ],
           githubUrl: "https://github.com/yahia-SA/fixiez",
           liveUrl: "https://github.com/yahia-SA/fixiez",
@@ -275,22 +304,27 @@ const translations = {
       professionalTitle: "Professional Skills",
       languagesTitle: "Languages",
       technical: [
-        { name: "Flutter", level: 95 },
-        { name: "Dart", level: 95 },
+        { name: "Flutter / Dart", level: 95 },
+        { name: "BLoC / Cubit, Riverpod, Provider", level: 92 },
+        { name: "Clean Architecture, MVVM, SOLID", level: 90 },
+        { name: "Supabase & PowerSync", level: 88 },
+        { name: "Firebase (Auth, Firestore, FCM, Functions)", level: 90 },
+        { name: "REST APIs, Dio, Retrofit", level: 92 },
         { name: "Kotlin", level: 88 },
-        { name: "Swift", level: 90 },
-        { name: "C++", level: 85 },
-        { name: "objective-c", level: 85 },
-        { name: "JavaScript", level: 80 },
-        { name: "Git", level: 80 },
-        { name: "HTML/CSS", level: 50 },
+        { name: "Swift (UIKit, SwiftUI)", level: 90 },
+        { name: "Hive, SQLite, SharedPreferences", level: 88 },
+        { name: "Unit & Widget Testing", level: 80 },
+        { name: "CI/CD (GitHub Actions, Codemagic, Fastlane)", level: 82 },
+        { name: "App Release (Play Console, App Store Connect)", level: 88 },
+        { name: "Performance (Flutter DevTools)", level: 85 },
+        { name: "Git & Code Review", level: 88 },
       ],
       professional: [
         { name: "Problem Solving", level: 95 },
         { name: "Project Management", level: 85 },
         { name: "Team Collaboration", level: 90 },
         { name: "Communication", level: 90 },
-        { name: "Agile Methodology", level: 85 },
+        { name: "Agile / Scrum", level: 85 },
       ],
       languages: [
         { name: "English", level: 90 },
@@ -341,9 +375,9 @@ const translations = {
     hero: {
       greeting: "مرحبًا، أنا",
       name: "يحيى سمير",
-      title: "مهندس برمجيات موبايل",
+      title: "مطوّر Flutter",
       description:
-        "مهندس برمجيات موبايل أبني تطبيقات أندرويد و iOS جاهزة للإنتاج باستخدام Flutter و Kotlin و Swift. أركّز على معمارية نظيفة وأنظمة قابلة للتوسع وتجربة مستخدم متميزة — Firebase وواجهات REST وأداء قابل للقياس.",
+        "مطوّر Flutter بخبرة تزيد عن سنتين وأكثر من 7 تطبيقات منشورة على أندرويد و iOS، مع خلفية في Kotlin و Swift. أبني تطبيقات قابلة للتوسع تعمل دون اتصال باستخدام Clean Architecture و BLoC و Supabase و Firebase و PowerSync، لتطبيقات تجاوز مجموع تنزيلاتها 10 آلاف.",
       contactBtn: "اتصل بي",
       projectsBtn: "عرض المشاريع",
       resumeBtn: "السيرة الذاتية",
@@ -352,7 +386,8 @@ const translations = {
       title: "عنّي",
       subtitle: "مطور مكرس له شغف بإنشاء حلول رقمية ذات تأثير",
       paragraphs: [
-        "مهندس برمجيات موبايل أبني تطبيقات أندرويد و iOS جاهزة للإنتاج باستخدام Flutter و Kotlin و Swift. أركّز على معمارية نظيفة وأنظمة قابلة للتوسع وتجربة مستخدم متميزة — Firebase وواجهات REST وأداء قابل للقياس.",
+        "مطوّر Flutter بخبرة تزيد عن سنتين، سلّمت أكثر من 7 تطبيقات موبايل منشورة على أندرويد و iOS. لدي خلفية قوية في Clean Architecture ومبادئ SOLID والأنظمة التي تعمل دون اتصال وتطوير Flutter القابل للتوسع.",
+        "أبني تطبيقات إنتاجية وأصونها باستخدام BLoC و Supabase و Firebase و PowerSync و CI/CD، وأنشرها على الموبايل وسطح المكتب. تجاوز مجموع تنزيلات التطبيقات التي عملت عليها 10 آلاف، وأهتم بالأداء والاعتمادية وتجربة المستخدم.",
       ],
       details: {
         age: "العمر",
@@ -383,18 +418,25 @@ const translations = {
       ],
       work: [
         {
-          position: "مطوّر موبايل (أندرويد و iOS)",
-          company: "إبداع للتكنولوجيا الرقمية (Ebdaa Digital Technology)",
-          date: "يناير 2026 – حتى الآن",
+          position: "مطوّر Flutter",
+          company: "MemoryChat (عن بُعد)",
+          date: "يونيو 2026 – حتى الآن",
           description:
-            "• طوّرت تطبيقات أندرويد و iOS أصلية بـ Kotlin و Swift وفق Clean Architecture. • دمجت Firebase (Auth، Firestore، Cloud Functions)، الإشعارات، وواجهات REST. • حسّنت استجابة الواجهة والتنقّل، مما رفع الاحتفاظ بالمستخدمين بنسبة 15%. • نفّذت CI/CD واختبارًا آليًا، وقلّلت الأعطال بنسبة 20%. • سلّمت 3 تطبيقات إنتاج بمعمارية قابلة للتوسع وسهلة الصيانة.",
+            "• أطوّر تطبيقًا مدعومًا بالذكاء الاصطناعي قائمًا على الاشتراكات باستخدام Flutter و Supabase و PowerSync على الموبايل وسطح المكتب. • أنفّذ مزامنة تعمل دون اتصال، وتسجيل الصوت وتشغيله، وتجارب بيانات لحظية.",
         },
         {
-          position: "مطوّر Flutter مستقل",
-          company: "عمل حر",
+          position: "مطوّر Flutter (عمل حر)",
+          company: "عمل حر — الإسكندرية، مصر",
           date: "أكتوبر 2024 – حتى الآن",
           description:
-            "• بنيت تطبيقات متعددة المنصات بـ Flutter باستخدام Bloc و Riverpod. • دمجت تخزينًا محليًا (Hive، SQLite) مع Firebase. • سلّمت تطبيقين إنتاج بأداء محسّن وواجهة سهلة الاستخدام.",
+            "• صمّمت وسلّمت تطبيقات Flutter متعددة المنصات باستخدام Clean Architecture و SOLID ونمط Repository. • دمجت واجهات REST (Dio) و Firebase (Auth، Firestore، FCM) و Supabase (PostgreSQL، Auth، Storage، Edge Functions). • أعددت Flutter Flavors (dev/staging/prod) مع متغيرات بيئة لمفاتيح API ومفاتيح الميزات. • حلّلت الأداء وحسّنته بـ Flutter DevTools، وكتبت اختبارات وحدة وواجهة وتكامل.",
+        },
+        {
+          position: "مطوّر موبايل (أندرويد و iOS)",
+          company: "إبداع للتكنولوجيا الرقمية — الدوحة، قطر (عن بُعد)",
+          date: "يناير 2026 – أبريل 2026",
+          description:
+            "• طوّرت تطبيقات أندرويد (Kotlin) و iOS (Swift) أصلية وفق Clean Architecture وخدمات Firebase. • عملت مع GitHub Actions و Fastlane وتوقيع التطبيقات وسير عمل النشر وإدارة الإصدارات على المتاجر.",
         },
         {
           position: "أخصائي تقنية معلومات — ضابط احتياط",
@@ -418,9 +460,18 @@ const translations = {
         "إليك بعض المشاريع التي عملت عليها. كل واحد منها علمني دروسًا قيمة وساعدني على النمو كمطور.",
       items: [
         {
+          title: "MemoryChat — منصة ذاكرة بالذكاء الاصطناعي",
+          description:
+            "منصة محادثة وحفظ ذكريات مدعومة بالذكاء الاصطناعي، باشتراكات مدفوعة ومزامنة تعمل دون اتصال على الموبايل وسطح المكتب.",
+          image: memoryChatIcon,
+          technologies: ["فلاتر", "Supabase", "PowerSync", "ذكاء اصطناعي", "BLoC", "يعمل دون اتصال"],
+          googlePlayUrl:
+            "https://play.google.com/store/apps/details?id=app.memorychat.app",
+        },
+        {
           title: "تطبيق إيجي جيم (Egy Gym App)",
           description:
-            "منصة متكاملة لإدارة الصالات الرياضية بمصر، تدعم تتبع التمارين، وحساب الأنظمة الغذائية التلقائي (BMR)، ونظام إشعارات ذكي، مع إدارة 4 أدوار مختلفة للمستخدمين.",
+            "منصة متكاملة لإدارة الصالات الرياضية بأربعة أدوار (مدير، مدرب، استقبال، متدرب)، تشمل برامج التمارين وخطط تغذية مبنية على BMR وتحليلات الجسم وإشعارات فورية وواجهة عربية كاملة من اليمين لليسار.",
           image: egyGymIcon,
           technologies: [
             "فلاتر",
@@ -434,15 +485,24 @@ const translations = {
           appStoreUrl: "https://apps.apple.com/eg/app/egy-gym-app/id6768382862",
         },
         {
+          title: "أسعار السوق — متابعة أسعار السوق",
+          description:
+            "يتابع أسعار السوق اليومية مع بيانات تعمل دون اتصال وتنبيهات فورية بتغيّر الأسعار.",
+          image: asaarAlsouqIcon,
+          technologies: ["فلاتر", "يعمل دون اتصال", "تنبيهات أسعار لحظية"],
+          googlePlayUrl:
+            "https://play.google.com/store/apps/details?id=com.asaaralsouq.app",
+        },
+        {
           title: "إليكادي (Elecadi)",
           description:
             "تطبيق تجارة إلكترونية للإلكترونيات: تصفّح المنتجات والشراء وتتبّع الطلبات.",
           image: elecadiIcon,
           technologies: [
             "فلاتر",
-            "تجارة إلكترونية",
-            "REST APIs",
-            "Clean Architecture",
+            "Flutter Flavors",
+            "تحسين الأداء",
+            "النشر على المتاجر",
           ],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.elcadi.app.com",
@@ -453,7 +513,7 @@ const translations = {
           description:
             "حجز سيارات أجرة مع طلبات الرحلات والدفع وتتبّع السائق لحظيًا.",
           image: rateelTaxiIcon,
-          technologies: ["فلاتر", "تتبّع لحظي", "خرائط", "مدفوعات"],
+          technologies: ["فلاتر", "تتبّع لحظي", "بوابات دفع", "Dart Streams"],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.codeCraft.rateelTaxi",
         },
@@ -465,8 +525,9 @@ const translations = {
           technologies: [
             "فلاتر",
             "Clean Architecture",
+            "Bloc",
             "REST APIs",
-            "تطوير موبايل",
+            "يعمل دون اتصال",
           ],
           googlePlayUrl:
             "https://play.google.com/store/apps/details?id=com.can.canelmarg",
@@ -506,14 +567,14 @@ const translations = {
         },
         {
           title: "تطبيق Fixiez",
-          description: "تطبيق شاملة لإدارة خدمات الصيانة والفنيين.",
+          description: "تطبيق خدمات منزلية لحجز فنيي الصيانة، مع محفظة ونظام تقييم.",
           image: fixiezimage,
           technologies: [
             "فلاتر",
-            "REST API",
-            "Shared Preferences",
+            "Clean Architecture",
             "Dio",
             "Bloc",
+            "محفظة ونظام تقييم",
           ],
           githubUrl: "https://github.com/yahia-SA/fixiez",
           liveUrl: "https://github.com/yahia-SA/fixiez",
@@ -598,22 +659,27 @@ const translations = {
       professionalTitle: "المهارات المهنية",
       languagesTitle: "اللغات",
       technical: [
-        { name: "فلاتر", level: 95 },
-        { name: "دارت", level: 95 },
+        { name: "فلاتر / دارت", level: 95 },
+        { name: "BLoC / Cubit، Riverpod، Provider", level: 92 },
+        { name: "Clean Architecture، MVVM، SOLID", level: 90 },
+        { name: "Supabase و PowerSync", level: 88 },
+        { name: "Firebase (Auth، Firestore، FCM، Functions)", level: 90 },
+        { name: "واجهات REST، Dio، Retrofit", level: 92 },
         { name: "كوتلين", level: 88 },
-        { name: "سويفت", level: 90 },
-        { name: "C++", level: 85 },
-        { name: "Objective-C", level: 85 },
-        { name: "جافا سكربت", level: 80 },
-        { name: "Git", level: 80 },
-        { name: "HTML/CSS", level: 50 },
+        { name: "سويفت (UIKit، SwiftUI)", level: 90 },
+        { name: "Hive، SQLite، SharedPreferences", level: 88 },
+        { name: "اختبارات الوحدة والواجهة", level: 80 },
+        { name: "CI/CD (GitHub Actions، Codemagic، Fastlane)", level: 82 },
+        { name: "نشر التطبيقات (Play Console، App Store Connect)", level: 88 },
+        { name: "الأداء (Flutter DevTools)", level: 85 },
+        { name: "Git ومراجعة الكود", level: 88 },
       ],
       professional: [
         { name: "حل المشكلات", level: 95 },
         { name: "إدارة المشاريع", level: 85 },
         { name: "التعاون الجماعي", level: 90 },
         { name: "التواصل", level: 90 },
-        { name: "منهجية أجايل", level: 85 },
+        { name: "أجايل / سكرم", level: 85 },
       ],
       languages: [
         { name: "الإنجليزية", level: 90 },
